@@ -42,7 +42,7 @@ export default function Nav() {
             aria-label="Build With Abdul - Home"
           >
             <img
-              src="/build-with-abdul-wordmark-dark.png"
+              src="/build-with-abdul-wordmark-dark.webp"
               alt="Build With Abdul"
               className="w-36 lg:w-44 h-auto object-contain"
             />

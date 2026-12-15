@@ -10,7 +10,13 @@ export default function AboutPage() {
     <div className="pt-16 md:pt-20">
       <About />
       <Resume />
-      <PageCta eyebrow="Next" lines={["How I think", "about the web."]} to="/writing" label="Read the journal" secondary={{ to: "/work", label: "See the work" }} />
+      <PageCta
+        eyebrow="Explore"
+        lines={["Good websites", "start with purpose."]}
+        to="/work"
+        label="Explore my work"
+        secondary={{ to: "/writing", label: "Read my articles" }}
+      />
     </div>
   );
 }

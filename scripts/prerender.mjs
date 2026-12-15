@@ -87,7 +87,7 @@ for (const [ route, m ] of Object.entries(PAGE_META)) {
   const personSchema = route === "/" ? {
     "@context": "https://schema.org",
     "@type": "Person",
-    name: "Olamoyegun Abdulsalam",
+    name: "Abdulsalam Olamoyegun",
     url: SITE_URL,
     image,
     jobTitle: "Web Developer",

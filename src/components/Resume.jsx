@@ -6,18 +6,22 @@ const EXPERIENCE = [
   {
     range: "2025 — Present",
     role: "Independent Web Developer",
-    detail: "Building Vendorly, AuditIQ, and DevBalance, alongside client websites.",
+    detail:
+      "Building business websites, web applications, and digital products. Current projects include Vendorly, AuditIQ, and DevBalance, alongside websites developed for clients.",
   },
 ];
 
 export default function Resume() {
   return (
-    <section id="resume" className="relative overflow-hidden px-5 md:px-10 lg:px-16  py-12 md:py-15">
+    <section
+      id="resume"
+      className="relative overflow-hidden px-5 md:px-10 lg:px-16 py-12 md:py-15"
+    >
       <div className="mx-auto max-w-7xl">
         <SectionHeading
-          eyebrow="RESUME"
-          lead="Looking for"
-          trail="my experience?"
+          eyebrow="EXPERIENCE"
+          lead="Where I've"
+          trail="been building."
           align="left"
         />
 
@@ -26,13 +30,18 @@ export default function Resume() {
             <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted">
               Experience
             </span>
+
             <div className="mt-4 border-t border-line">
               {EXPERIENCE.map((e) => (
                 <div key={e.role} className="py-6 border-b border-line">
-                  <span className="font-mono text-xs text-muted">{e.range}</span>
+                  <span className="font-mono text-xs text-muted">
+                    {e.range}
+                  </span>
+
                   <h3 className="text-2xl font-semibold tracking-[-0.03em] text-ink mt-1">
                     {e.role}
                   </h3>
+
                   <p className="mt-2 max-w-lg text-[15px] leading-7 text-muted">
                     {e.detail}
                   </p>
@@ -43,13 +52,17 @@ export default function Resume() {
             <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-muted mt-12 block">
               Education
             </span>
+
             <div className="mt-4 border-t border-line">
               <div className="py-6">
-                {/* TODO: replace with your actual start/expected-graduation years */}
-                <span className="font-mono text-xs text-muted">In progress</span>
+                <span className="font-mono text-xs text-muted">
+                  In progress
+                </span>
+
                 <h3 className="text-2xl font-semibold tracking-[-0.03em] text-ink mt-1">
-                  Koladaisi University Ibadan
+                  KolaDaisi University, Ibadan
                 </h3>
+
                 <p className="mt-2 text-[15px] leading-7 text-muted">
                   B.Sc. Computer Science
                 </p>
@@ -61,20 +74,27 @@ export default function Resume() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, margin: "-80px" }}
-            transition={{ duration: 0.6, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+            transition={{
+              duration: 0.6,
+              delay: 0.1,
+              ease: [0.22, 1, 0.36, 1],
+            }}
             className="lg:col-span-5"
           >
             <p className="max-w-md text-[15px] leading-7 text-muted">
-              I'm open to software development opportunities and projects
-              where I can build useful products and solve real problems.
-            </p>
-            <p className="mt-5 max-w-md text-[15px] leading-7 text-muted">
-              <span className="font-medium text-ink">Looking to hire me?</span>{" "}
-              Send me the job description and I'll share the most relevant
-              version of my resume.
+              I'm open to web development opportunities and projects where I can
+              contribute to building useful digital products, solving practical
+              problems, and creating meaningful user experiences.
             </p>
 
-            {/* TODO: put your resume PDF in /public as resume.pdf */}
+            <p className="mt-5 max-w-md text-[15px] leading-7 text-muted">
+              <span className="font-medium text-ink">
+                Looking to work with me?
+              </span>{" "}
+              Share some details about your project or opportunity, and let's
+              discuss how I can contribute.
+            </p>
+
             <a
               href="/resume.pdf"
               target="_blank"
@@ -85,7 +105,11 @@ export default function Resume() {
                 View resume
                 <span className="absolute left-0 -bottom-0.5 h-px w-full bg-ink scale-x-0 origin-left transition-transform duration-300 group-hover:scale-x-100" />
               </span>
-              <ArrowUpRight size={15} className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+
+              <ArrowUpRight
+                size={15}
+                className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
             </a>
           </motion.div>
         </div>

@@ -2,16 +2,16 @@
 export const SITE_URL = "https://buildwithabdul.name.ng";
 export const SITE_NAME = "Abdulsalam | Web Developer";
 export const DEFAULT_TITLE =
-  "Olamoyegun Abdulsalam | Web Developer for Coaches & Consultants";
+  "Abdulsalam Olamoyegun | Web Developer for Coaches & Consultants"; 
 export const DEFAULT_DESCRIPTION =
-  "Olamoyegun Abdulsalam builds strategic WordPress and custom-coded websites for coaches, consultants and professional firms, helping them communicate their value, build credibility and attract client enquiries.";
+  "Abdulsalam Olamoyegun builds strategic WordPress and custom-coded websites for coaches, consultants and professional firms, helping them communicate their value, build trust and generate client enquiries.";
 export const DEFAULT_IMAGE = "/abdulsalam.png";
 
 export const PAGE_META = {
   "/": { name: "", description: DEFAULT_DESCRIPTION },
   "/work": {
     name: "Work",
-    description: "Explore selected website projects and case studies by Olamoyegun Abdulsalam, including business websites, web applications and digital products."
+    description: "Explore selected website projects and case studies by Abdulsalam Olamoyegun, including business websites, web applications and digital products."
   },
   "/services": {
     name: "Services",
@@ -19,11 +19,11 @@ export const PAGE_META = {
   },
   "/about": {
     name: "About",
-    description: "Learn about Olamoyegun Abdulsalam, a web developer building WordPress websites and custom web applications for businesses and professional firms."
+    description: "Learn about Abdulsalam Olamoyegun, a web developer building strategic WordPress websites and custom web applications for coaches, consultants and professional firms."
   },
   "/writing": {
     name: "Writing",
-    description: "Read practical articles by Olamoyegun Abdulsalam on website development, WordPress, SEO, web hosting, technology and building better online experiences."
+    description: "Read practical articles by Abdulsalam Olamoyegun on website development, WordPress, SEO, web hosting, technology and building better online experiences."
   },
 };
 

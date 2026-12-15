@@ -5,37 +5,37 @@ const STORY = [
   {
     when: "January 2025",
     title: "Started learning by building",
-    text: "I started learning web development independently through YouTube tutorials, documentation, and hands-on practice. Rather than waiting until I felt ready, I kept building and learning from what didn't work.",
+    text: "I began learning web development independently through YouTube tutorials, documentation, and hands-on practice. I learned by building projects, making mistakes, and improving with each attempt.",
   },
   {
     when: "2025 · 100 level",
     title: "My first hackathon",
-    text: "My first hackathon ended with a fourth-place finish. It gave me an early taste of building under pressure and showed me there was more to learn. I kept going, focusing on improving through practical projects rather than waiting until I knew everything.",
+    text: "My first hackathon ended with a fourth-place finish. It introduced me to collaborative problem-solving and building under pressure, while motivating me to keep improving through practical projects.",
   },
   {
     when: "2026 · 200 level",
     title: "Led a team to first place",
-    text: "I led a team that built CampusMind AI, an AI-powered campus assistant designed to help students find university information, get study support, plan their day, and organize their timetables. We represented our university against two other universities and finished in first place.",
+    text: "I led a team that built CampusMind AI, an AI-powered campus assistant designed to help students access university information, get study support, plan their day, and organize their timetables. We represented our university against two other universities and secured first place.",
   },
   {
     when: "2026 · GSI Buildathon",
     title: "Explored permanent storage and Web3",
-    text: "Our team built a journal publishing workflow that helps journalists publish their work and make it available for indexing, with permanent storage as part of the solution. I worked on the database and storage side, using Arweave-related technology. The experience introduced me to Web3 and gave me a deeper appreciation for the infrastructure behind applications. Our team finished in second place.",
+    text: "Our team developed a journal publishing workflow that helps journalists publish their work and make it available for indexing, with permanent storage as part of the solution. I worked on the database and storage integration using Arweave-related technology. We finished in second place, and the experience introduced me to Web3 infrastructure.",
   },
   {
     when: "October 2026 · BMONI × TINC Hackathon",
     title: "Building financial tools for students",
-    text: "Zuko is a student finance application designed to help students track transactions, manage budgets, and work toward financial goals. I worked on the Supabase integration, authentication, transaction handling, and financial calculations. The project gave me practical experience connecting application logic with the data and financial workflows users rely on.",
+    text: "Our team built Zuko, a student finance application for tracking transactions, managing budgets, and working toward financial goals. I handled Supabase integration, authentication, transaction handling, and financial calculations, connecting the application's logic with the data behind its core features.",
   },
   {
-    when: "November 2026 · Hack Global, hosted by Polaris School of Technology.",
-    title: "Building AI-powered flood prediction and early-warning tools",
-    text: "FloodGuard AI is a community-focused flood prediction and early-warning platform designed to help residents identify flood risks, report hazards, and receive timely alerts. I worked on the Supabase database architecture, authentication, backend APIs, hazard reporting workflows, admin verification, and location data integration. The project gave me practical experience building backend infrastructure for a real-world problem involving geospatial data, community reports, and risk monitoring.",
+    when: "November 2026 · Hack Global",
+    title: "Building AI-powered flood prediction tools",
+    text: "Our team developed FloodGuard AI, a community-focused platform for identifying flood risks, reporting hazards, and receiving early warnings. I worked on the Supabase database architecture, authentication, backend APIs, hazard reporting, admin verification, and location data integration.",
   },
   {
     when: "Now",
     title: "Building beyond tutorials",
-    text: "Today, I'm applying what I've learned to real products, client websites, and applications that solve practical problems. From building tools for online vendors to auditing websites and developing business websites, my focus is on understanding the problem, making thoughtful technical decisions, and creating something useful.",
+    text: "Today, I apply what I've learned to client websites, digital products, and applications that solve practical problems. My work includes business websites, tools for online vendors, and website auditing applications. I focus on understanding the problem, choosing the right approach, and building solutions that deliver practical value.",
   },
 ];
 
@@ -60,10 +60,11 @@ export default function About() {
               delay={0.1}
               className="mt-8 max-w-sm text-[15px] leading-7 text-ink-soft"
             >
-              I build websites and applications with a focus on the problem
-              behind the product. That means understanding what people need,
-              making the experience clear, and building solutions that work
-              beyond the initial launch.
+              I’m a web developer focused on building websites and applications
+              that solve practical problems. I combine thoughtful
+              problem-solving, user-focused design, and modern web technologies
+              to create digital experiences that are useful, clear, and built
+              with purpose.
             </Reveal>
           </div>
         </div>
