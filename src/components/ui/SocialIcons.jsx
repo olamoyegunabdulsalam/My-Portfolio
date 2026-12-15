@@ -4,17 +4,17 @@ import { FaWhatsapp, FaInstagram } from "react-icons/fa6";
 export const SOCIALS = [
   {
     label: "GitHub",
-    href: "https://github.com/your-username",
+    href: "https://github.com/olamoyegunabdulsalam",
     Icon: GithubIcon,
   },
   {
     label: "LinkedIn",
-    href: "https://linkedin.com/in/your-username",
+    href: "https://www.linkedin.com/in/abdulsalam-olamoyegun/",
     Icon: LinkedinIcon,
   },
   {
     label: "Instagram",
-    href: "https://instagram.com/your-username",
+    href: "https://www.instagram.com/abdulsalam_olamoyegun/",
     Icon: InstagramIcon,
   },
 ];

@@ -56,7 +56,7 @@ export default function Hero() {
               </p>
 
               <h1 className="font-display font-semibold text-paper leading-[0.95] tracking-tight text-[11vw] sm:text-[8vw] md:text-[6.2vw] lg:text-[104px] mt-3 -ml-1">
-                Olamoyegun Abdulsalam
+                Abdulsalam Olamoyegun
               </h1>
             </div>
 
