@@ -1,5 +1,5 @@
 
-export const SITE_URL = "https://abdulsalamdev.vercel.app";
+export const SITE_URL = "https://buildwithabdul.name.ng";
 export const SITE_NAME = "Abdulsalam | Web Developer";
 export const DEFAULT_TITLE = "Abdulsalam | Web Developer Building Websites Around Business Goals";
 export const DEFAULT_DESCRIPTION =
