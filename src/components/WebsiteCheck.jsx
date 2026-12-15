@@ -75,10 +75,11 @@ export default function WebsiteCheck() {
               className="mt-4 font-display text-5xl font-semibold leading-[0.95] tracking-[-0.055em] md:text-7xl lg:text-8xl"
             />
             <p className="mt-8 max-w-lg text-[15px] leading-7 text-ink-soft md:text-base">
-              I'll review your website to identify issues affecting its
-              performance, search visibility, accessibility, and user
-              experience. You'll get a clear breakdown of what needs attention
-              and which improvements to prioritize.
+              I'll review your website to uncover issues that could be affecting
+              how visitors experience your business online. You'll receive a
+              clear breakdown of what needs attention, from performance and
+              search visibility to accessibility and usability, along with
+              practical recommendations for improvement.
             </p>
             <ul className="mt-6 flex flex-wrap gap-2" aria-label="What I check">
               {CHECKS.map((c) => (
@@ -104,9 +105,14 @@ export default function WebsiteCheck() {
                   </p>
                   <p className="mt-2 text-sm leading-relaxed text-ink-soft">
                     Thanks. I'll review{" "}
-                    <span className="font-medium text-ink break-all">{url.trim()}</span> and
-                    send you a breakdown at{" "}
-                    <span className="font-medium text-ink break-all">{email.trim()}</span>.
+                    <span className="font-medium text-ink break-all">
+                      {url.trim()}
+                    </span>{" "}
+                    and send you a breakdown at{" "}
+                    <span className="font-medium text-ink break-all">
+                      {email.trim()}
+                    </span>
+                    .
                   </p>
                   <button
                     onClick={reset}
@@ -163,10 +169,18 @@ export default function WebsiteCheck() {
                       role="alert"
                       className="mt-4 flex items-start gap-2 rounded-xl border border-line-strong bg-paper px-4 py-3 text-sm leading-relaxed text-ink"
                     >
-                      <AlertCircle size={16} className="mt-0.5 shrink-0" aria-hidden="true" />
+                      <AlertCircle
+                        size={16}
+                        className="mt-0.5 shrink-0"
+                        aria-hidden="true"
+                      />
                       <span>
-                        Sorry, that didn't go through. Please try again, or email me at{" "}
-                        <a href={`mailto:${EMAIL}`} className="font-medium underline underline-offset-2">
+                        Sorry, that didn't go through. Please try again, or
+                        email me at{" "}
+                        <a
+                          href={`mailto:${EMAIL}`}
+                          className="font-medium underline underline-offset-2"
+                        >
                           {EMAIL}
                         </a>
                         .
@@ -182,7 +196,9 @@ export default function WebsiteCheck() {
                         className="w-full flex items-center justify-center gap-2 gradient-cta text-paper text-sm font-medium py-3.5 rounded-full hover:opacity-90 transition-opacity disabled:opacity-60 disabled:cursor-wait"
                       >
                         <Send size={14} aria-hidden="true" />
-                        {status === "sending" ? "Sending…" : "Get a free website check"}
+                        {status === "sending"
+                          ? "Sending…"
+                          : "Get a free website check"}
                       </button>
                     </Magnetic>
                   </div>

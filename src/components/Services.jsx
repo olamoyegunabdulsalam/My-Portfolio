@@ -6,32 +6,42 @@ import Magnetic from "./ui/Magnetic.jsx";
 import ContactModal from "./ContactModal.jsx";
 import { TOOLS } from "./ui/TechIcons.jsx";
 
+
 const SERVICES = [
-  {
-    n: "01",
-    title: "Business websites",
-    text: "Professional websites designed to communicate your value clearly and make it easier for customers to take action.",
-    tech: ["React", "Tailwind CSS", "HTML", "CSS"],
-  },
+
+{
+  n: "01",
+  title: "Business websites",
+  text: "Professional websites for coaches, consultants and growing businesses, built with WordPress or custom code to communicate their expertise, build credibility and attract potential clients.",
+  tech: ["WordPress", "React", "Tailwind CSS", "HTML", "CSS"],
+},
   {
     n: "02",
     title: "Web applications",
-    text: "Custom web applications for businesses that need functionality beyond a traditional website.",
-    tech: ["React", "Node.js", "Express", "Supabase", "PostgreSQL", "REST APIs"],
+    text: "Custom web applications that help businesses manage processes, serve customers and deliver digital services more effectively.",
+    tech: [
+      "React",
+      "Node.js",
+      "Express",
+      "Supabase",
+      "PostgreSQL",
+      "REST APIs",
+    ],
   },
   {
     n: "03",
     title: "Landing pages",
-    text: "Focused landing pages designed around a specific campaign, product or business goal.",
+    text: "Purpose-built pages that present a specific service, product or offer clearly and guide visitors towards taking action.",
     tech: ["React", "JavaScript", "Tailwind CSS"],
   },
   {
     n: "04",
     title: "Website improvement",
-    text: "Performance, SEO, accessibility, usability and conversion-focused improvements for existing websites.",
+    text: "Improvements to existing websites, covering speed, search visibility, accessibility, usability and the overall visitor experience.",
     tech: ["JavaScript", "React", "PageSpeed"],
   },
 ];
+
 
 export default function Services() {
   const [open, setOpen] = useState(false);

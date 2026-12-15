@@ -38,11 +38,10 @@ export default function FeaturedWork() {
                 Problem
               </span>
               <br />
-              Social media vendors often manage their businesses through posts,
-              DMs, and WhatsApp conversations. Customers have to ask for product
-              pictures, prices, and availability individually, while sellers
-              repeatedly share the same information and struggle to keep their
-              products organized.
+              Social media sellers often manage products through posts, DMs and
+              WhatsApp conversations. Customers have to ask for product details
+              individually, making it difficult for sellers to organise their
+              catalogs and manage enquiries.
             </p>
 
             <p>
@@ -50,13 +49,10 @@ export default function FeaturedWork() {
                 Solution
               </span>
               <br />
-              Vendorly gives social media sellers a dedicated, shareable
-              storefront where customers can browse products, explore
-              collections, and place orders directly through WhatsApp. It also
-              includes AI-powered campaign generation that helps sellers create
-              promotional flyers, captions, and hashtags for their products,
-              making it easier to showcase what they sell and bring their
-              products to more potential customers.
+              Vendorly gives sellers a dedicated online storefront where
+              customers can browse products, explore collections and order
+              directly through WhatsApp. It also helps sellers create
+              promotional content using AI-powered campaign tools.
             </p>
           </Reveal>
           <Reveal

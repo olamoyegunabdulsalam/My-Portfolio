@@ -34,7 +34,7 @@ function withHead(html, { title, description, url, image, type = "website", json
   out = setTag(out, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(description)}" />`);
   out = setTag(out, /<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${esc(url)}" />`);
   out = setTag(out, /<meta property="og:image"[^>]*>/, `<meta property="og:image" content="${esc(image)}" />`);
-  out = setTag(out, /<meta name="twitter:card"[^>]*>/, `<meta name="twitter:card" content="summary_large_image" />`);
+  out = setTag(out, /<meta name="twitter:image"[^>]*>/, `<meta name="twitter:image" content="${esc(image)}" />`);
   if (jsonLd) out = out.replace("</head>", `  <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>\n  </head>`);
   return out;
 }
@@ -78,14 +78,43 @@ const write = (route, html) => {
 
 const urls = [];
 
+
 // Static pages
-for (const [route, m] of Object.entries(PAGE_META)) {
+for (const [ route, m ] of Object.entries(PAGE_META)) {
   const url = SITE_URL + (route === "/" ? "/" : route);
-  const html = withHead(template, { title: titleFor(m.name), description: m.description, url, image: abs(DEFAULT_IMAGE) });
-  if (route === "/") fs.writeFileSync(path.join(dist, "index.html"), html);
-  else write(route, html);
+  const image = abs(DEFAULT_IMAGE);
+
+  const personSchema = route === "/" ? {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: "Olamoyegun Abdulsalam",
+    url: SITE_URL,
+    image,
+    jobTitle: "Web Developer",
+    sameAs: [
+      "https://github.com/olamoyegunabdulsalam",
+      "https://www.instagram.com/abdulsalam_olamoyegun/",
+      "https://www.linkedin.com/in/abdulsalam-olamoyegun/"
+    ]
+  } : undefined;
+
+  const html = withHead(template, {
+    title: titleFor(m.name),
+    description: m.description,
+    url,
+    image,
+    jsonLd: personSchema
+  });
+
+  if (route === "/") {
+    fs.writeFileSync(path.join(dist, "index.html"), html);
+  } else {
+    write(route.slice(1), html);
+  }
+
   urls.push({ loc: url });
 }
+
 
 // Articles (only those with text; empty drafts stay out of search)
 for (const a of articles.filter((x) => x.blocks.length)) {
@@ -114,4 +143,4 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://w
   .join("\n")}\n</urlset>\n`;
 fs.writeFileSync(path.join(dist, "sitemap.xml"), sitemap);
 fs.writeFileSync(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}/sitemap.xml\n`);
-console.log(`prerendered ${urls.length} pages + sitemap.xml + robots.txt`);
+  console.log(`prerendered ${urls.length} pages + sitemap.xml + robots.txt`);

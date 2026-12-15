@@ -36,10 +36,10 @@ export default function Contact() {
         <div className="relative">
           <LineReveal
             lines={[
-              "Your business has",
-              "a problem.",
-              ["Let's build the", "text-paper/45"],
-              ["right solution.", "text-paper/45"],
+              "Have a business",
+              "goal?",
+              ["Let's build the right", "text-paper/45"],
+              ["website for it.", "text-paper/45"],
             ]}
             className="font-display text-[2.6rem] font-semibold leading-[0.95] tracking-[-0.055em] sm:text-6xl md:text-7xl lg:text-[7rem]"
           />
@@ -47,8 +47,9 @@ export default function Contact() {
             delay={0.2}
             className="mt-8 max-w-md text-[15px] leading-7 text-paper/70 md:text-base"
           >
-            Tell me what you're trying to accomplish. I'll help you figure out
-            what needs to be built.
+            Whether you need a website to establish your business online,
+            communicate your expertise or attract more enquiries, let's discuss
+            what would work best for your goals.
           </Reveal>
           <Reveal
             delay={0.3}
@@ -86,8 +87,9 @@ export default function Contact() {
             Web Developer
           </span>
           <p className="mt-4 max-w-xs text-sm leading-6 text-muted">
-            Building websites that help founders and businesses communicate
-            their value, build trust, and generate revenue.
+            Building websites that help coaches, consultants and professional
+            firms communicate their value, build trust and attract potential
+            clients.
           </p>
           <span className="mt-5 inline-flex items-center gap-2 font-mono text-[11px] text-ink-soft">
             <span className="relative flex h-2 w-2">
