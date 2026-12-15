@@ -1,11 +1,31 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 
+
 const ITEMS = [
-  { n: "01", title: "Services", text: "What I can build for your business.", to: "/services", cta: "See services" },
-  { n: "02", title: "About", text: "How I got here, and how I think.", to: "/about", cta: "Read my story" },
-  { n: "03", title: "Writing", text: "Four articles on websites, pricing, AI search and hiring.", to: "/writing", cta: "Read the journal" },
+  {
+    n: "01",
+    title: "Services",
+    text: "Website solutions designed around your business goals.",
+    to: "/services",
+    cta: "See services",
+  },
+  {
+    n: "02",
+    title: "About",
+    text: "How I got here, and how I approach the work I do.",
+    to: "/about",
+    cta: "Read my story",
+  },
+  {
+    n: "03",
+    title: "Writing",
+    text: "Practical insights on websites, business growth, technology and making better digital decisions.",
+    to: "/writing",
+    cta: "Read the journal",
+  },
 ];
+
 
 /** Home page: editorial rows that lead into the other pages. */
 export default function Explore() {

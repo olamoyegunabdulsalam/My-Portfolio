@@ -33,5 +33,16 @@ export function usePageMeta(name, description, { path, image } = {}) {
     setMeta('meta[property="og:description"]', metaTag("property", "og:description"), desc);
     setMeta('meta[property="og:url"]', metaTag("property", "og:url"), url);
     setMeta('meta[property="og:image"]', metaTag("property", "og:image"), img);
+    setMeta(
+      'meta[name="twitter:card"]',
+      metaTag("name", "twitter:card"),
+      "summary_large_image"
+    );
+
+    setMeta(
+      'meta[name="twitter:image"]',
+      metaTag("name", "twitter:image"),
+      img
+    );
   }, [name, description, path, image]);
 }

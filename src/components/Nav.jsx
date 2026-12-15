@@ -38,9 +38,14 @@ export default function Nav() {
         >
           <Link
             to="/"
-            className="font-display font-semibold tracking-tight text-[15px]"
+            className="flex items-center shrink-0"
+            aria-label="Build With Abdul - Home"
           >
-            ABDULSALAM
+            <img
+              src="/build-with-abdul-wordmark-dark.png"
+              alt="Build With Abdul"
+              className="w-36 lg:w-44 h-auto object-contain"
+            />
           </Link>
 
           <ul className="flex items-center gap-5 lg:gap-6">

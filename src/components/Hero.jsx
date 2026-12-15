@@ -48,12 +48,15 @@ export default function Hero() {
 
         <div className="absolute inset-x-0 bottom-0 z-10 p-5 md:p-8">
           <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-6">
-            <div>
-              <p className="text-paper/85 text-sm md:text-base max-w-[38ch] leading-relaxed">
-                 Building websites that help founders and businesses communicate their value, build trust, and generate revenue.
+            <div className="max-w-4xl">
+              <p className="text-paper/85 text-sm md:text-base max-w-[42ch] leading-relaxed">
+                I help coaches, consultants and professional firms present their
+                expertise, build trust with potential clients and generate more
+                enquiries through strategic websites.
               </p>
-              <h1 className="font-display font-semibold text-paper leading-[0.9] tracking-tight text-[16vw] sm:text-[10vw] md:text-[6.2vw] lg:text-[104px] mt-2 -ml-1">
-                Abdulsalam
+
+              <h1 className="font-display font-semibold text-paper leading-[0.95] tracking-tight text-[11vw] sm:text-[8vw] md:text-[6.2vw] lg:text-[104px] mt-3 -ml-1">
+                Olamoyegun Abdulsalam
               </h1>
             </div>
 
@@ -70,8 +73,9 @@ export default function Hero() {
 
       <div className="mt-10 flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-8">
         <span className="font-mono text-[11px] text-muted whitespace-nowrap">
-          TRUSTED BY BUSINESSES LIKE
+          SELECTED ORGANISATIONS & COLLABORATIONS
         </span>
+
         <div className="flex flex-wrap gap-2.5">
           {TRUSTED_BY.map((name) => (
             <span
@@ -93,6 +97,7 @@ export default function Hero() {
           <ArrowUpRight size={16} />
         </Link>
       </div>
+
       <ContactModal open={modalOpen} onClose={() => setModalOpen(false)} />
     </section>
   );

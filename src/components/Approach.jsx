@@ -2,28 +2,30 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { LineReveal } from "./ui/Reveal.jsx";
 
+
 const STAGES = [
   {
     n: "01",
     title: "Understand",
-    text: "Understand the business, audience and actual problem.",
+    text: "Learn about your business, the people you want to reach, your services and what you want your website to achieve.",
   },
   {
     n: "02",
     title: "Plan",
-    text: "Define what the website needs to communicate and what visitors need to do.",
+    text: "Shape the website's structure, messaging and features around your business goals and what potential clients need to know.",
   },
   {
     n: "03",
     title: "Build",
-    text: "Design and develop the experience with performance, usability and scalability in mind.",
+    text: "Design and develop a professional, responsive website that communicates your value and makes it easy for visitors to take action.",
   },
   {
     n: "04",
     title: "Improve",
-    text: "Launch, learn and improve based on real usage.",
+    text: "Launch your website, review how it performs and identify opportunities to make the experience better.",
   },
 ];
+
 
 function Heading() {
   return (
