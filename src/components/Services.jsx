@@ -1,9 +1,8 @@
-import { useState } from "react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
 import { Reveal } from "./ui/Reveal.jsx";
 import Magnetic from "./ui/Magnetic.jsx";
-import ContactModal from "./ContactModal.jsx";
 import { TOOLS } from "./ui/TechIcons.jsx";
 
 
@@ -44,7 +43,6 @@ const SERVICES = [
 
 
 export default function Services() {
-  const [open, setOpen] = useState(false);
   const names = TOOLS.map((t) => t.name);
 
   return (
@@ -69,13 +67,13 @@ export default function Services() {
               </Reveal>
               <Reveal delay={0.15} className="mt-8">
                 <Magnetic>
-                  <button
-                    onClick={() => setOpen(true)}
+                  <Link
+                    to="/contact"
                     className="gradient-cta inline-flex items-center gap-2 text-paper px-6 py-3.5 text-sm font-medium rounded-full hover:opacity-90 transition-opacity"
                   >
                     Start a project
                     <ArrowUpRight size={16} />
-                  </button>
+                  </Link>
                 </Magnetic>
               </Reveal>
             </div>
@@ -146,7 +144,6 @@ export default function Services() {
           ))}
         </div>
       </div>
-      <ContactModal open={open} onClose={() => setOpen(false)} />
     </section>
   );
 }

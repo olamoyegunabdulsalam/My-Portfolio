@@ -1,57 +1,29 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { CheckCircle2, Loader2, Send } from "lucide-react";
 import Modal from "./ui/Modal.jsx";
 import { SocialRow, WhatsAppIcon } from "./ui/SocialIcons.jsx";
 import { EMAIL, whatsappLink } from "../lib/contact.js";
-
-// Replace with your own endpoint from formspree.io (Form > Integration)
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/xgaapzvj";
+import { useEnquiryForm } from "../hooks/useEnquiryForm.js";
 
 export default function ContactModal({ open, onClose }) {
-  const [name, setName] = useState("");
-  const [contact, setContact] = useState("");
-  const [need, setNeed] = useState("");
-  const [status, setStatus] = useState("idle"); // idle | sending | success | error
-
-  const canSend = name.trim() && contact.trim() && need.trim();
-  const sending = status === "sending";
+  const {
+    name,
+    setName,
+    contact,
+    setContact,
+    need,
+    setNeed,
+    status,
+    canSend,
+    sending,
+    resetStatus,
+    handleSubmit,
+  } = useEnquiryForm();
 
   // Start fresh the next time the modal opens after a successful send
   useEffect(() => {
-    if (open && status === "success") setStatus("idle");
+    if (open && status === "success") resetStatus();
   }, [open]); // eslint-disable-line react-hooks/exhaustive-deps
-
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    if (!canSend || sending) return;
-
-    setStatus("sending");
-
-    try {
-      const res = await fetch(FORMSPREE_ENDPOINT, {
-        method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          name: name.trim(),
-          email: contact.trim(), 
-          message: need.trim(),
-          _subject: `Project enquiry from ${name.trim()}`,
-        }),
-      });
-
-      if (!res.ok) throw new Error("Request failed");
-
-      setName("");
-      setContact("");
-      setNeed("");
-      setStatus("success");
-    } catch {
-      setStatus("error");
-    }
-  };
 
   return (
     <Modal open={open} onClose={onClose} labelledBy="contact-modal-title">
