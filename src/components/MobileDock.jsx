@@ -6,6 +6,7 @@ const ITEMS = [
   { to: "/work", label: "Work", icon: Briefcase },
   { to: "/services", label: "Services", icon: Layers },
   { to: "/about", label: "About", icon: User },
+  { to: "/contact", label: "Contact", icon: Mail },
 ];
 
 export default function MobileDock() {
@@ -29,15 +30,6 @@ export default function MobileDock() {
             </li>
           );
         })}
-        <li>
-          <button
-            onClick={() => document.getElementById("contact")?.scrollIntoView({ behavior: "smooth" })}
-            aria-label="Contact"
-            className={itemClass(false)}
-          >
-            <Mail size={18} strokeWidth={2} />
-          </button>
-        </li>
       </ul>
     </nav>
   );

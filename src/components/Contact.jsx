@@ -1,7 +1,5 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom";
 import { ArrowUpRight, Mail } from "lucide-react";
-import ContactModal from "./ContactModal.jsx";
 import Magnetic from "./ui/Magnetic.jsx";
 import { LineReveal, Reveal } from "./ui/Reveal.jsx";
 import { SocialRow } from "./ui/SocialIcons.jsx";
@@ -13,17 +11,20 @@ const FOOT_LINKS = [
   ["Services", "/services"],
   ["About", "/about"],
   ["Writing", "/writing"],
+  ["Contact", "/contact"],
 ];
 
 export default function Contact() {
-  const [modalOpen, setModalOpen] = useState(false);
+  // On /contact the page itself is the call to action, so only the footer shows.
+  const onContactPage = useLocation().pathname === "/contact";
 
   return (
     <section
       id="contact"
-      className="px-4 md:px-6 pt-16 md:pt-24 pb-10 max-w-[1400px] mx-auto"
+      className={`px-4 md:px-6 pb-10 max-w-[1400px] mx-auto ${onContactPage ? "pt-6 md:pt-10" : "pt-16 md:pt-24"}`}
     >
       {/* Final CTA: the dark frame echoes the hero's rounded-3xl card */}
+      {!onContactPage && (
       <div className="relative overflow-hidden rounded-3xl bg-ink text-paper px-6 py-16 md:px-14 md:py-28">
         <div
           aria-hidden="true"
@@ -56,8 +57,8 @@ export default function Contact() {
             className="mt-10 flex flex-wrap items-center gap-5"
           >
             <Magnetic>
-              <button
-                onClick={() => setModalOpen(true)}
+              <Link
+                to="/contact"
                 className="group inline-flex items-center gap-2 rounded-full bg-paper px-7 py-4 text-sm font-medium text-ink transition-opacity hover:opacity-90"
               >
                 Start a project
@@ -65,7 +66,7 @@ export default function Contact() {
                   size={16}
                   className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
                 />
-              </button>
+              </Link>
             </Magnetic>
             <a
               href={`mailto:${EMAIL}`}
@@ -77,6 +78,7 @@ export default function Contact() {
           </Reveal>
         </div>
       </div>
+      )}
 
       <footer className="mt-14 grid gap-10 border-t border-line pt-8 md:grid-cols-12">
         <div className="md:col-span-5">
@@ -129,7 +131,6 @@ export default function Contact() {
           </span>
         </div>
       </footer>
-      <ContactModal open={modalOpen} onClose={() => setModalOpen(false)} />
     </section>
   );
 }

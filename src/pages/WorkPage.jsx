@@ -8,8 +8,8 @@ export default function WorkPage() {
   usePageMeta(PAGE_META["/work"].name, PAGE_META["/work"].description, { path: "/work" });
   return (
     <div className="pt-16 md:pt-20">
-      <Work />
       <Clients />
+      <Work />
       <PageCta eyebrow="Next" lines={["See what I", "can build for you."]} to="/services" label="View services" />
     </div>
   );

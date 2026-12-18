@@ -10,6 +10,7 @@ const WorkPage = lazy(() => import("./pages/WorkPage.jsx"));
 const ServicesPage = lazy(() => import("./pages/ServicesPage.jsx"));
 const AboutPage = lazy(() => import("./pages/AboutPage.jsx"));
 const WritingPage = lazy(() => import("./pages/WritingPage.jsx"));
+const ContactPage = lazy(() => import("./pages/ContactPage.jsx"));
 const ArticlePage = lazy(() => import("./pages/ArticlePage.jsx"));
 
 /* New page → top. A #hash (e.g. /work#vendorly) scrolls to that element instead. */
@@ -70,6 +71,7 @@ export default function App() {
         <Route path="services" element={<ServicesPage />} />
         <Route path="about" element={<AboutPage />} />
         <Route path="writing" element={<WritingPage />} />
+        <Route path="contact" element={<ContactPage />} />
         <Route path="writing/:slug" element={<ArticlePage />} />
         <Route path="*" element={<NotFound />} />
       </Route>

@@ -25,6 +25,10 @@ export const PAGE_META = {
     name: "Writing",
     description: "Read practical articles by Abdulsalam Olamoyegun on website development, WordPress, SEO, web hosting, technology and building better online experiences."
   },
+  "/contact": {
+    name: "Contact",
+    description: "Tell Abdulsalam Olamoyegun about your project. Start an enquiry for a WordPress or custom-coded website that explains your services and builds client trust."
+  },
 };
 
 export const titleFor = (name) => (name ? `${name} | ${SITE_NAME}` : DEFAULT_TITLE);

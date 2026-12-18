@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 import { Link, useLocation } from "react-router-dom";
-import ContactModal from "./ContactModal.jsx";
 
 const LINKS = [
   { to: "/work", label: "Work" },
@@ -14,7 +13,6 @@ export default function Nav() {
   const { pathname } = useLocation();
   const isActive = (to) => pathname === to || pathname.startsWith(`${to}/`);
   const [scrolled, setScrolled] = useState(false);
-  const [modalOpen, setModalOpen] = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 80);
@@ -24,6 +22,21 @@ export default function Nav() {
   }, []);
 
   return (
+    <>
+         {/* Mobile only: logo bar (desktop uses the floating nav below) */}
+      <header className="fixed top-0 left-0 right-0 z-40 md:hidden border-b border-line bg-paper/90 backdrop-blur-md">
+        <div className="flex h-16 items-center px-4">
+          <Link to="/" aria-label="Build With Abdul - Home">
+            <img
+              src="/build-with-abdul-wordmark-dark.webp"
+              alt="Build With Abdul"
+              className="w-32 h-auto object-contain"
+            />
+          </Link>
+        </div>
+      </header>
+      
+      {/* Desktop */}
     <header className="fixed top-0 left-0 right-0 z-40 hidden md:block pointer-events-none">
       <div className="mx-auto max-w-[1400px] px-8 pt-5 flex justify-center">
         <motion.nav
@@ -82,16 +95,16 @@ export default function Nav() {
                 Available for new projects
               </span>
             )}
-            <button
-              onClick={() => setModalOpen(true)}
+            <Link
+              to="/contact"
               className="gradient-cta text-paper text-[13px] font-medium rounded-full px-5 py-2.5 hover:opacity-90 transition-opacity"
             >
               Start a project
-            </button>
+            </Link>
           </div>
         </motion.nav>
       </div>
-      <ContactModal open={modalOpen} onClose={() => setModalOpen(false)} />
     </header>
+    </>
   );
 }
